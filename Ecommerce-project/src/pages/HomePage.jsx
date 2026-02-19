@@ -1,6 +1,6 @@
 import { Header } from '../components/Header';
 import { products } from '../../starting-code/data/products'
-import './HomePage.css'
+import './HomePage.css' 
 
 export function HomePage() {
 

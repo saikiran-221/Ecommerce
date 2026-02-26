@@ -19,8 +19,6 @@ export function CheckoutPage({ cart , loadCart }) {
     fetchCheckoutData();
   }, []);
 
-  
-
   useEffect(() => {
 
     const updatePaymentData = async () => {
